@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original Bhat, Barnard and Birbilis dataset separately."
+type: software
+title: "Aluminium Yield Strength ML: Group-Aware Evaluation and Input Ablations"
+authors:
+  - family-names: Brahmkhatri
+    given-names: Pankit
+version: 0.1.0
+date-released: '2026-09-11'
+repository-code: 'https://github.com/pxnkit/aluminium-yield-strength-ml'
+url: 'https://github.com/pxnkit/aluminium-yield-strength-ml'
+abstract: "Research software for reproducible, group-aware yield-strength regression, input ablation and descriptor-representation comparisons in aluminium alloys."
+keywords:
+  - aluminium alloys
+  - materials informatics
+  - yield strength
+  - group-aware validation
+  - input ablation

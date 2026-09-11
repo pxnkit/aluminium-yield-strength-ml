@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "model_fits": 350,
+  "distinct_group_partitions": 25,
+  "max_numeric_difference": 4.263256414560601e-14,
+  "scope": "Arithmetic, data alignment, proxy-group separation and reference reproduction; not external validation or measurement certification."
+}

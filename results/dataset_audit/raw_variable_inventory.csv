@@ -1,0 +1,32 @@
+,missing_rows,included_as_ML_predictor,note
+Unnamed: 0,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Processing,0,True,Raw field; elemental data are separately supplied as atomic percentages.
+Ag,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Al,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+B,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Be,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Bi,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Cd,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Co,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Cr,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Cu,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Er,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Eu,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Fe,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Ga,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Li,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Mg,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Mn,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Ni,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Pb,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Sc,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Si,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Sn,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Ti,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+V,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Zn,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Zr,0,False,Raw field; elemental data are separately supplied as atomic percentages.
+Elongation (%),108,False,Raw field; elemental data are separately supplied as atomic percentages.
+Tensile Strength (MPa),33,False,Excluded predictor: may be unavailable at prediction time and act as a target proxy.
+Yield Strength (MPa),109,False,"Target, never a predictor."
+class,0,False,Raw field; elemental data are separately supplied as atomic percentages.

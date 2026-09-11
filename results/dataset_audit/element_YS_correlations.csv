@@ -1,0 +1,26 @@
+element,Pearson_r_with_YS,n,concentration_unit,zeros_included
+Ag,0.16037800271101882,1045,atomic percent,True
+Al,-0.42359535818060573,1045,atomic percent,True
+B,-0.10157642690194595,1045,atomic percent,True
+Be,0.014575254189323723,1045,atomic percent,True
+Bi,0.013200561198572729,1045,atomic percent,True
+Cd,0.053907959124135485,1045,atomic percent,True
+Co,-0.008628387995966314,1045,atomic percent,True
+Cr,0.05734043434927968,1045,atomic percent,True
+Cu,0.33738922242314634,1045,atomic percent,True
+Er,-0.07462082421444995,1045,atomic percent,True
+Eu,,1045,atomic percent,True
+Fe,-0.01956388030075852,1045,atomic percent,True
+Ga,-0.008992579643733576,1045,atomic percent,True
+Li,0.2097248009502113,1045,atomic percent,True
+Mg,0.2151688911515478,1045,atomic percent,True
+Mn,-0.1268255010972065,1045,atomic percent,True
+Ni,-0.006977633440761029,1045,atomic percent,True
+Pb,0.013200561198572757,1045,atomic percent,True
+Sc,0.00860221692739084,1045,atomic percent,True
+Si,-0.12065742718045319,1045,atomic percent,True
+Sn,-0.04689713232840278,1045,atomic percent,True
+Ti,0.049255930074920067,1045,atomic percent,True
+V,-0.04497644875546392,1045,atomic percent,True
+Zn,0.6368156517706712,1045,atomic percent,True
+Zr,0.45433315471356506,1045,atomic percent,True

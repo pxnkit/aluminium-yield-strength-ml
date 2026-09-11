@@ -1,0 +1,29 @@
+{
+  "source_rows": 1154,
+  "missing_YS_excluded": 109,
+  "retained_targets_and_processing_match_in_order": true,
+  "rows": 1045,
+  "descriptors": 51,
+  "proxy_groups": 543,
+  "rows_in_repeated_proxy_groups": 755,
+  "processing_classes": 9,
+  "YS_range_MPa": [
+    10.3421355,
+    790.0
+  ],
+  "composition_groups_with_multiple_processing_classes": 138,
+  "composition_grouping_precision": "Six decimal places in atomic percent; not alloy identity",
+  "outlier_flags_not_removed": 31,
+  "partition_rows": {
+    "train": 838,
+    "val": 103,
+    "test": 104
+  },
+  "dataset_sha256": {
+    "al_data.csv": "a3dd4f5091e485cf4db90308babcad38831174ddafbb6ae03df4ca3d4a647906",
+    "descriptors_with_target.csv": "ebc26456e004c13bac04f81ad1cb5ed3cdddad74e194a7c39a9860241c185b36",
+    "readyatomicdataset.csv": "058c345f66cb0e698624949c7e1729063727639c0ec298284826129ec65424db",
+    "split_manifest_seed55.csv": "634af7d7e3203ed20564cbc05716e489d329c451ca11fdf3db1780bea4b3f2bf"
+  },
+  "scope": "Descriptive row-weighted summaries. Correlations are not causal; PCA is unsupervised and not used in the predictive pipeline. Original measurements and descriptor derivations are not independently certified."
+}

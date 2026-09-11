@@ -1,0 +1,1046 @@
+row_index,group_id,processing,y,partition
+0,0,Solutionised + Artificially peak aged,583.3,train
+1,1,Solutionised + Artificially over aged,513.0,train
+2,2,Solutionised + Artificially peak aged,300.0,train
+3,3,Solutionised + Artificially peak aged,265.0,train
+4,4,Solutionised + Artificially peak aged,290.0,val
+5,5,Solutionised + Artificially peak aged,220.0,train
+6,6,Solutionised + Artificially peak aged,90.0,test
+7,7,Solutionised + Artificially peak aged,350.0,val
+8,8,Solutionised + Artificially peak aged,415.0,train
+9,9,Solutionised + Artificially peak aged,410.0,train
+10,10,No Processing,80.0,train
+11,11,No Processing,85.0,train
+12,12,No Processing,100.0,train
+13,13,No Processing,90.0,train
+14,14,Solutionised + Artificially peak aged,110.0,val
+15,15,Solutionised + Artificially peak aged,185.0,test
+16,16,Solutionised + Artificially peak aged,220.0,train
+17,2,Solutionised + Artificially peak aged,260.0,train
+18,17,Solutionised + Artificially peak aged,170.0,train
+19,18,Solutionised + Artificially peak aged,165.0,train
+20,19,Solutionised + Artificially peak aged,160.0,train
+21,4,Solutionised + Artificially peak aged,275.0,val
+22,20,No Processing,172.0,train
+23,21,Solutionised + Artificially peak aged,159.0,train
+24,22,Solutionised + Artificially peak aged,199.0,val
+25,23,Artificial aged,138.0,train
+26,24,Artificial aged,196.0,train
+27,25,Artificial aged,194.0,test
+28,26,Artificial aged,209.0,test
+29,27,Solutionised,130.0,train
+30,28,Solutionised,125.0,train
+31,29,Solutionised,130.0,val
+32,30,Solutionised,140.0,test
+33,14,Solutionised + Artificially peak aged,150.0,val
+34,15,Solutionised + Artificially peak aged,210.0,test
+35,16,Solutionised + Artificially peak aged,265.0,train
+36,17,Solutionised + Artificially peak aged,200.0,train
+37,18,Solutionised + Artificially peak aged,195.0,train
+38,19,Solutionised + Artificially peak aged,190.0,train
+39,31,Solutionised + Artificially peak aged,147.0,val
+40,32,Solutionised + Artificially peak aged,368.0,train
+41,9,Solutionised + Artificially peak aged,420.0,train
+42,21,Solutionised + Artificially peak aged,198.0,train
+43,22,Solutionised + Artificially peak aged,240.0,val
+44,33,Solutionised + Artificially peak aged,43.0,test
+45,34,Solutionised + Artificially peak aged,216.0,test
+46,35,Solutionised + Artificially peak aged,288.0,train
+47,36,Solutionised + Artificially peak aged,309.0,train
+48,21,Solutionised + Artificially peak aged,147.0,train
+49,22,Solutionised + Artificially peak aged,193.0,val
+50,3,Solutionised + Artificially peak aged,265.0,train
+51,4,Solutionised + Artificially peak aged,280.0,val
+52,5,Solutionised + Artificially peak aged,220.0,train
+53,37,Solutionised + Artificially peak aged,162.0,val
+54,38,Solutionised + Artificially peak aged,160.0,test
+55,39,Strain hardened,58.6,train
+56,40,Strain hardened,106.0,train
+57,41,Strain hardened,75.0,val
+58,42,Strain hardened,180.0,train
+59,43,Strain hardened,138.0,train
+60,44,Strain hardened,152.5,train
+61,45,Strain hardened,148.0,train
+62,46,Strain hardened,188.5,val
+63,42,Strain hardened,125.0,train
+64,47,Strain hardened,124.105626,train
+65,48,Strain hardened,115.0,train
+66,48,Strain hardened,115.0,train
+67,48,Strain hardened,117.210869,train
+68,43,Strain hardened,103.5,train
+69,49,Strain hardened,131.000383,val
+70,50,Strain hardened,130.0,train
+71,44,Strain hardened,110.5,train
+72,51,Strain hardened,158.57941100000005,train
+73,45,Strain hardened,117.0,train
+74,52,Strain hardened,165.474168,train
+75,46,Strain hardened,130.5,val
+76,53,Strain hardened,172.368925,test
+77,50,Strain hardened,205.0,train
+78,54,Strain hardened,230.0,train
+79,55,Strain hardened,255.0,train
+80,56,Strain hardened,105.0,train
+81,57,Strain hardened,130.0,train
+82,58,Strain hardened,130.0,train
+83,59,Strain hardened,125.0,train
+84,39,Strain hardened,157.5,train
+85,60,Strain hardened,166.0,train
+86,43,Strain hardened,205.0,train
+87,61,Strain hardened,205.0,train
+88,62,Strain hardened,234.0,val
+89,63,Strain hardened,145.0,train
+90,63,Strain hardened,145.0,train
+91,64,Strain hardened,220.0,train
+92,64,Strain hardened,220.0,train
+93,65,Strain hardened,315.0,train
+94,65,Strain hardened,315.0,train
+95,56,Strain hardened,115.0,train
+96,66,Strain hardened,115.0,train
+97,67,Strain hardened,89.63184100000002,train
+98,68,Strain hardened,117.210869,test
+99,57,Strain hardened,150.0,train
+100,57,Strain hardened,151.684654,train
+101,58,Strain hardened,150.0,train
+102,69,Strain hardened,144.789897,train
+103,59,Strain hardened,145.0,train
+104,70,Strain hardened,145.0,test
+105,71,Strain hardened,140.0,train
+106,72,Strain hardened,150.5,train
+107,73,Strain hardened,190.5,train
+108,60,Strain hardened,189.0,train
+109,43,Strain hardened,235.0,train
+110,61,Strain hardened,235.0,train
+111,74,Strain hardened,310.0,val
+112,56,Strain hardened,140.0,train
+113,57,Strain hardened,170.0,train
+114,58,Strain hardened,170.0,train
+115,59,Strain hardened,170.0,train
+116,70,Strain hardened,165.0,test
+117,60,Strain hardened,212.0,train
+118,62,Strain hardened,251.5,val
+119,75,Strain hardened,110.31611200000002,train
+120,56,Strain hardened,150.0,train
+121,76,Strain hardened,117.210869,train
+122,77,Strain hardened,50.5,train
+123,67,Strain hardened,124.105626,train
+124,78,Strain hardened,117.210869,train
+125,68,Strain hardened,151.684654,test
+126,57,Strain hardened,193.053196,train
+127,57,Strain hardened,195.0,train
+128,58,Strain hardened,195.0,train
+129,69,Strain hardened,186.158439,train
+130,59,Strain hardened,185.0,train
+131,79,Strain hardened,227.526981,train
+132,80,Strain hardened,186.158439,train
+133,81,Strain hardened,230.0,train
+134,71,Strain hardened,180.0,train
+135,72,Strain hardened,195.0,train
+136,82,Strain hardened,262.000766,train
+137,73,Strain hardened,240.0,train
+138,60,Strain hardened,238.0,train
+139,83,Strain hardened,405.0,train
+140,84,Strain hardened,406.790663,train
+141,62,Strain hardened,264.5,val
+142,85,Strain hardened,206.84271,train
+143,66,Strain hardened,180.0,train
+144,86,Strain hardened,165.0,train
+145,78,Strain hardened,144.789897,train
+146,68,Strain hardened,165.474168,test
+147,69,Strain hardened,220.63222400000004,train
+148,87,Strain hardened,324.053579,train
+149,39,Strain hardened,256.0,train
+150,40,Strain hardened,246.0,train
+151,60,Strain hardened,276.5,train
+152,88,Strain hardened,372.316878,train
+153,89,Strain hardened,395.0,train
+154,62,Strain hardened,393.0,val
+155,84,Strain hardened,434.369691,train
+156,90,Strain hardened,95.0,train
+157,52,Strain hardened,282.685037,train
+158,91,Strain hardened,144.789897,train
+159,92,Strain hardened,110.31611200000002,train
+160,93,Strain hardened,110.31611200000002,train
+161,57,Strain hardened,137.89514,train
+162,57,Strain hardened,140.0,train
+163,94,Strain hardened,137.89514,train
+164,58,Strain hardened,160.0,train
+165,95,Strain hardened,158.57941100000005,val
+166,95,Strain hardened,160.0,val
+167,96,Strain hardened,165.474168,test
+168,97,Strain hardened,158.57941100000005,train
+169,98,Strain hardened,170.0,train
+170,99,Strain hardened,172.368925,train
+171,100,Strain hardened,199.947953,train
+172,55,Strain hardened,165.0,train
+173,53,Strain hardened,144.789897,test
+174,94,Strain hardened,158.57941100000005,train
+175,95,Strain hardened,165.474168,val
+176,97,Strain hardened,165.474168,train
+177,82,Strain hardened,255.106009,train
+178,92,Strain hardened,131.000383,train
+179,57,Strain hardened,165.0,train
+180,57,Strain hardened,165.474168,train
+181,95,Strain hardened,185.0,val
+182,97,Strain hardened,186.158439,train
+183,98,Strain hardened,240.0,train
+184,99,Strain hardened,241.31649500000003,train
+185,100,Strain hardened,262.000766,train
+186,47,Strain hardened,179.26368200000005,train
+187,52,Strain hardened,227.526981,train
+188,57,Strain hardened,115.0,train
+189,101,Strain hardened,145.0,train
+190,102,Strain hardened,170.0,train
+191,87,Strain hardened,195.0,train
+192,87,Strain hardened,195.0,train
+193,42,Strain hardened,205.0,train
+194,40,Strain hardened,162.0,train
+195,48,Strain hardened,205.0,train
+196,48,Strain hardened,205.0,train
+197,43,Strain hardened,175.5,train
+198,49,Strain hardened,206.84271,val
+199,50,Strain hardened,215.4,train
+200,50,Strain hardened,215.4,train
+201,50,Strain hardened,205.0,train
+202,44,Strain hardened,193.0,train
+203,54,Strain hardened,230.0,train
+204,55,Strain hardened,255.0,train
+205,51,Strain hardened,227.526981,train
+206,45,Strain hardened,207.0,train
+207,52,Strain hardened,255.106009,train
+208,46,Strain hardened,210.5,val
+209,51,Strain hardened,248.211252,train
+210,45,Strain hardened,246.5,train
+211,52,Strain hardened,262.000766,train
+212,57,Strain hardened,137.89514,train
+213,57,Strain hardened,140.0,train
+214,101,Strain hardened,165.0,train
+215,101,Strain hardened,165.474168,train
+216,102,Strain hardened,199.947953,train
+217,102,Strain hardened,200.0,train
+218,87,Strain hardened,213.737467,train
+219,87,Strain hardened,215.0,train
+220,87,Strain hardened,215.0,train
+221,42,Strain hardened,240.0,train
+222,39,Strain hardened,186.0,train
+223,40,Strain hardened,181.0,train
+224,47,Strain hardened,241.31649500000003,train
+225,48,Strain hardened,227.526981,train
+226,48,Strain hardened,230.0,train
+227,48,Strain hardened,230.0,train
+228,43,Strain hardened,203.0,train
+229,49,Strain hardened,255.106009,val
+230,50,Strain hardened,255.0,train
+231,44,Strain hardened,240.0,train
+232,62,Strain hardened,283.0,val
+233,51,Strain hardened,282.685037,train
+234,45,Strain hardened,283.0,train
+235,52,Strain hardened,296.474551,train
+236,57,Strain hardened,165.0,train
+237,101,Strain hardened,180.0,train
+238,102,Strain hardened,230.0,train
+239,87,Strain hardened,240.0,train
+240,87,Strain hardened,240.0,train
+241,39,Strain hardened,230.5,train
+242,40,Strain hardened,210.5,train
+243,48,Strain hardened,250.0,train
+244,48,Strain hardened,250.0,train
+245,44,Strain hardened,268.5,train
+246,92,Strain hardened,131.000383,train
+247,93,Strain hardened,158.57941100000005,train
+248,57,Strain hardened,185.0,train
+249,57,Strain hardened,186.158439,train
+250,57,Strain hardened,165.0,train
+251,57,Strain hardened,165.474168,train
+252,94,Strain hardened,165.474168,train
+253,95,Strain hardened,185.0,val
+254,95,Strain hardened,206.84271,val
+255,97,Strain hardened,186.158439,train
+256,101,Strain hardened,199.947953,train
+257,101,Strain hardened,200.0,train
+258,102,Strain hardened,248.211252,train
+259,102,Strain hardened,250.0,train
+260,98,Strain hardened,240.0,train
+261,99,Strain hardened,241.31649500000003,train
+262,87,Strain hardened,255.0,train
+263,87,Strain hardened,255.0,train
+264,87,Strain hardened,255.106009,train
+265,39,Strain hardened,250.5,train
+266,40,Strain hardened,232.5,train
+267,100,Strain hardened,268.895523,train
+268,48,Strain hardened,268.895523,train
+269,48,Strain hardened,270.0,train
+270,48,Strain hardened,270.0,train
+271,83,Strain hardened,345.0,train
+272,44,Strain hardened,298.0,train
+273,84,Strain hardened,344.73785,train
+274,38,Solutionised + Artificially peak aged,165.0,test
+275,103,Solutionised + Artificially peak aged,132.0,train
+276,38,Solutionised + Artificially peak aged,298.0,test
+277,104,Solutionised + Artificially peak aged,376.0,train
+278,105,No Processing,172.0,train
+279,106,No Processing,242.0,train
+280,107,No Processing,240.0,train
+281,108,No Processing,220.0,test
+282,109,No Processing,10.3421355,train
+283,110,No Processing,35.0,train
+284,111,No Processing,40.0,train
+285,112,No Processing,20.684271,train
+286,113,No Processing,50.5,train
+287,114,No Processing,34.473785,train
+288,115,No Processing,34.473785,train
+289,116,No Processing,27.579028000000005,train
+290,117,No Processing,35.0,train
+291,118,No Processing,27.579028000000005,train
+292,118,No Processing,34.473785,train
+293,119,No Processing,27.579028000000005,test
+294,120,No Processing,34.473785,train
+295,121,No Processing,40.0,train
+296,121,No Processing,41.368542,train
+297,121,No Processing,41.368542,train
+298,122,No Processing,41.368542,train
+299,123,No Processing,48.263299,train
+300,123,No Processing,48.263299,train
+301,124,No Processing,55.0,train
+302,123,No Processing,50.0,train
+303,125,No Processing,41.368542,train
+304,126,No Processing,41.368542,train
+305,127,No Processing,48.263299,train
+306,127,No Processing,50.0,train
+307,128,No Processing,40.0,train
+308,129,No Processing,48.263299,train
+309,130,No Processing,55.0,test
+310,130,No Processing,55.15805600000001,test
+311,131,No Processing,50.15,train
+312,132,No Processing,55.15805600000001,train
+313,133,No Processing,45.0,test
+314,134,No Processing,41.368542,train
+315,135,No Processing,55.15805600000001,val
+316,136,No Processing,55.0,train
+317,137,No Processing,45.0,train
+318,138,No Processing,68.94757,train
+319,138,No Processing,70.0,train
+320,139,No Processing,90.5,train
+321,140,No Processing,55.15805600000001,train
+322,141,No Processing,50.15,train
+323,142,No Processing,75.842327,val
+324,143,No Processing,82.737084,train
+325,144,No Processing,89.63184100000002,train
+326,144,No Processing,90.0,train
+327,144,No Processing,90.0,train
+328,145,No Processing,58.0,test
+329,146,No Processing,115.0,train
+330,147,No Processing,68.94757,train
+331,148,No Processing,62.1,train
+332,149,No Processing,68.0,train
+333,149,No Processing,68.0,train
+334,150,No Processing,61.0,train
+335,151,No Processing,69.45,train
+336,152,No Processing,96.526598,train
+337,153,No Processing,117.210869,train
+338,154,No Processing,115.0,train
+339,154,No Processing,115.0,train
+340,154,No Processing,117.210869,train
+341,155,No Processing,56.0,train
+342,156,No Processing,100.0,test
+343,157,No Processing,87.35,val
+344,158,No Processing,82.737084,train
+345,159,No Processing,85.0,test
+346,160,No Processing,110.5,train
+347,161,No Processing,117.210869,train
+348,162,No Processing,115.0,train
+349,163,No Processing,68.94757,train
+350,164,No Processing,140.0,test
+351,164,No Processing,140.0,test
+352,165,No Processing,105.1,train
+353,165,No Processing,105.6,train
+354,165,No Processing,103.2,train
+355,166,No Processing,150.0,train
+356,167,No Processing,124.0,train
+357,167,No Processing,145.0,train
+358,167,No Processing,124.0,train
+359,168,No Processing,160.0,train
+360,169,No Processing,102.0,train
+361,170,No Processing,144.789897,train
+362,171,No Processing,151.684654,val
+363,172,No Processing,143.0,train
+364,173,No Processing,70.0,train
+365,174,No Processing,120.5,train
+366,175,No Processing,158.57941100000005,train
+367,176,No Processing,82.737084,train
+368,177,No Processing,75.0,train
+369,178,No Processing,95.0,train
+370,179,No Processing,117.0,train
+371,180,No Processing,96.526598,test
+372,181,No Processing,75.842327,test
+373,182,No Processing,170.0,train
+374,183,No Processing,75.0,train
+375,184,No Processing,68.94757,train
+376,185,No Processing,75.0,test
+377,186,No Processing,48.263299,train
+378,187,No Processing,105.0,train
+379,188,No Processing,103.421355,train
+380,189,No Processing,105.0,test
+381,190,No Processing,103.421355,train
+382,191,No Processing,105.0,train
+383,192,No Processing,151.684654,train
+384,193,Solutionised + Artificially over aged,80.3,val
+385,194,Solutionised + Artificially over aged,92.4,train
+386,195,Solutionised + Artificially over aged,104.0,test
+387,193,Solutionised + Artificially over aged,108.6,val
+388,194,Solutionised + Artificially over aged,119.3,train
+389,195,Solutionised + Artificially over aged,139.2,test
+390,196,Solutionised + Cold Worked + Naturally aged,140.0,train
+391,197,Solutionised + Cold Worked + Naturally aged,140.0,train
+392,198,Solutionised + Cold Worked + Naturally aged,145.0,train
+393,199,Solutionised + Cold Worked + Naturally aged,140.0,train
+394,200,Naturally aged,130.0,train
+395,201,Naturally aged,140.0,train
+396,202,Naturally aged,145.0,val
+397,203,Naturally aged,150.0,train
+398,204,Solutionised + Artificially peak aged,380.0,train
+399,205,Solutionised + Artificially peak aged,330.0,train
+400,206,Solutionised + Artificially peak aged,360.0,train
+401,207,Solutionised + Artificially peak aged,360.0,train
+402,208,Solutionised + Artificially over aged,515.0,train
+403,209,Solutionised + Artificially over aged,528.0,train
+404,209,Solutionised + Artificially over aged,430.0,train
+405,209,Solutionised + Artificially over aged,528.0,train
+406,210,Solutionised + Artificially peak aged,530.0,train
+407,209,Solutionised + Artificially over aged,460.0,train
+408,211,Solutionised + Artificially peak aged,190.0,train
+409,212,Naturally aged,89.63184100000002,test
+410,212,Naturally aged,89.63184100000002,test
+411,212,Naturally aged,90.0,test
+412,212,Naturally aged,90.0,test
+413,213,Naturally aged,65.0,train
+414,214,Naturally aged,113.5,train
+415,215,Naturally aged,108.5,train
+416,216,Naturally aged,90.25,train
+417,217,Solutionised + Artificially peak aged,346.0,val
+418,217,Solutionised + Artificially peak aged,342.0,val
+419,217,Solutionised + Artificially peak aged,334.0,val
+420,217,Solutionised + Artificially peak aged,343.0,val
+421,218,Naturally aged,145.0,train
+422,219,Naturally aged,145.0,train
+423,220,Naturally aged,149.0,train
+424,221,Naturally aged,140.0,train
+425,222,Solutionised + Artificially over aged,434.0,test
+426,222,Solutionised + Artificially over aged,442.0,test
+427,222,Solutionised + Artificially over aged,444.0,test
+428,222,Solutionised + Artificially over aged,436.0,test
+429,222,Solutionised + Artificially over aged,426.0,test
+430,222,Solutionised + Artificially over aged,429.0,test
+431,223,Solutionised + Cold Worked + Naturally aged,375.0,val
+432,224,Solutionised + Cold Worked + Naturally aged,295.0,train
+433,225,Solutionised + Cold Worked + Naturally aged,360.0,train
+434,226,Solutionised + Cold Worked + Naturally aged,301.0,train
+435,227,Solutionised + Cold Worked + Naturally aged,296.5,train
+436,228,Solutionised + Cold Worked + Naturally aged,296.474551,train
+437,229,Solutionised + Cold Worked + Naturally aged,345.0,train
+438,230,Solutionised + Cold Worked + Naturally aged,344.73785,train
+439,231,Solutionised + Cold Worked + Naturally aged,306.0,train
+440,231,Solutionised + Cold Worked + Naturally aged,306.0,train
+441,231,Solutionised + Cold Worked + Naturally aged,306.0,train
+442,232,Solutionised + Cold Worked + Naturally aged,310.0,test
+443,233,Solutionised + Cold Worked + Naturally aged,340.0,val
+444,233,Solutionised + Cold Worked + Naturally aged,340.0,val
+445,234,Solutionised + Cold Worked + Naturally aged,345.0,train
+446,234,Solutionised + Cold Worked + Naturally aged,345.0,train
+447,235,Solutionised + Cold Worked + Naturally aged,250.0,train
+448,236,Solutionised + Cold Worked + Naturally aged,248.211252,train
+449,237,Solutionised + Cold Worked + Naturally aged,226.0,train
+450,237,Solutionised + Cold Worked + Naturally aged,256.0,train
+451,238,Solutionised + Cold Worked + Naturally aged,309.0,train
+452,238,Solutionised + Cold Worked + Naturally aged,382.0,train
+453,229,Solutionised + Cold Worked + Naturally aged,325.0,train
+454,239,Solutionised + Cold Worked + Naturally aged,362.5,test
+455,230,Solutionised + Cold Worked + Naturally aged,324.053579,train
+456,240,Solutionised + Cold Worked + Naturally aged,369.0,train
+457,240,Solutionised + Cold Worked + Naturally aged,442.0,train
+458,235,Solutionised + Cold Worked + Naturally aged,250.0,train
+459,236,Solutionised + Cold Worked + Naturally aged,248.211252,train
+460,232,Solutionised + Cold Worked + Naturally aged,296.5,test
+461,241,Solutionised + Cold Worked + Naturally aged,324.0,val
+462,241,Solutionised + Cold Worked + Naturally aged,324.0,val
+463,241,Solutionised + Cold Worked + Naturally aged,324.0,val
+464,232,Solutionised + Cold Worked + Naturally aged,310.0,test
+465,242,Solutionised + Cold Worked + Naturally aged,344.5,train
+466,243,Solutionised + Cold Worked + Naturally aged,365.0,train
+467,243,Solutionised + Cold Worked + Naturally aged,365.0,train
+468,243,Solutionised + Cold Worked + Naturally aged,365.0,train
+469,232,Solutionised + Cold Worked + Naturally aged,310.0,test
+470,230,Solutionised + Cold Worked + Naturally aged,393.001149,train
+471,232,Solutionised + Cold Worked + Naturally aged,378.0,test
+472,229,Solutionised + Cold Worked + Naturally aged,395.0,train
+473,232,Solutionised + Cold Worked + Naturally aged,355.0,test
+474,235,Solutionised + Cold Worked + Naturally aged,215.0,train
+475,236,Solutionised + Cold Worked + Naturally aged,317.1588220000001,train
+476,244,Solutionised + Cold Worked + Naturally aged,345.0,train
+477,244,Solutionised + Cold Worked + Naturally aged,345.0,train
+478,244,Solutionised + Cold Worked + Naturally aged,345.0,train
+479,245,Solutionised + Cold Worked + Naturally aged,370.0,train
+480,245,Solutionised + Cold Worked + Naturally aged,370.0,train
+481,245,Solutionised + Cold Worked + Naturally aged,370.0,train
+482,246,Solutionised + Naturally aged,89.63184100000002,train
+483,246,Solutionised + Naturally aged,89.63184100000002,train
+484,246,Solutionised + Naturally aged,90.0,train
+485,247,Solutionised + Naturally aged,81.25,train
+486,248,Solutionised + Naturally aged,65.0,train
+487,249,Solutionised + Naturally aged,75.8,train
+488,250,Solutionised + Naturally aged,60.0,train
+489,250,Solutionised + Naturally aged,65.0,train
+490,251,Solutionised + Naturally aged,144.789897,val
+491,252,Solutionised + Naturally aged,145.0,val
+492,253,Solutionised + Naturally aged,110.5,train
+493,254,Solutionised + Naturally aged,150.0,test
+494,254,Solutionised + Naturally aged,186.158439,test
+495,255,Solutionised + Naturally aged,142.0,train
+496,256,Solutionised + Naturally aged,70.4,train
+497,257,Solutionised + Naturally aged,124.5,train
+498,258,Solutionised + Naturally aged,130.5,train
+499,259,Solutionised + Naturally aged,100.3,train
+500,260,Solutionised + Naturally aged,126.0,train
+501,261,Solutionised + Naturally aged,165.474168,train
+502,262,Solutionised + Naturally aged,165.0,train
+503,263,Solutionised + Naturally aged,154.5,train
+504,264,Solutionised + Naturally aged,60.0,train
+505,264,Solutionised + Naturally aged,72.0,train
+506,265,Solutionised + Naturally aged,177.0,train
+507,266,Solutionised + Naturally aged,124.5,train
+508,267,Solutionised + Naturally aged,228.0,train
+509,267,Solutionised + Naturally aged,228.0,train
+510,268,Solutionised + Naturally aged,195.0,train
+511,269,Solutionised + Naturally aged,164.3,test
+512,269,Solutionised + Naturally aged,170.3,test
+513,269,Solutionised + Naturally aged,163.2,test
+514,270,Solutionised + Naturally aged,194.5,train
+515,271,Solutionised + Naturally aged,206.84271,train
+516,272,Solutionised + Naturally aged,205.0,train
+517,273,Solutionised + Naturally aged,275.79028,train
+518,274,Solutionised + Naturally aged,260.0,train
+519,274,Solutionised + Naturally aged,260.0,train
+520,275,Solutionised + Naturally aged,275.0,train
+521,276,Solutionised + Naturally aged,280.0,train
+522,277,Solutionised + Naturally aged,232.5,train
+523,278,Solutionised + Naturally aged,325.0,train
+524,279,Solutionised + Naturally aged,290.0,train
+525,280,Solutionised + Naturally aged,438.0,train
+526,280,Solutionised + Naturally aged,438.0,train
+527,281,Solutionised + Naturally aged,289.579794,train
+528,282,Solutionised + Naturally aged,324.053579,test
+529,283,Solutionised + Naturally aged,456.79,test
+530,283,Solutionised + Naturally aged,456.79,test
+531,284,Solutionised + Naturally aged,330.72,train
+532,284,Solutionised + Naturally aged,330.72,train
+533,285,Solutionised + Naturally aged,289.0,train
+534,286,Solutionised + Naturally aged,270.0,train
+535,287,Solutionised + Naturally aged,400.0,train
+536,287,Solutionised + Naturally aged,400.0,train
+537,288,Solutionised + Naturally aged,378.95,train
+538,288,Solutionised + Naturally aged,378.95,train
+539,289,Solutionised + Naturally aged,250.0,test
+540,289,Solutionised + Naturally aged,250.0,test
+541,290,Solutionised + Naturally aged,240.0,train
+542,290,Solutionised + Naturally aged,240.0,train
+543,291,Solutionised + Naturally aged,461.5,train
+544,292,Solutionised + Naturally aged,245.0,train
+545,292,Solutionised + Naturally aged,245.0,train
+546,258,Solutionised + Naturally aged,130.5,train
+547,263,Solutionised + Naturally aged,150.5,train
+548,259,Solutionised + Naturally aged,100.3,train
+549,277,Solutionised + Naturally aged,232.5,train
+550,293,Solutionised + Naturally aged,185.0,train
+551,285,Solutionised + Naturally aged,231.0,train
+552,255,Solutionised + Naturally aged,133.0,train
+553,251,Solutionised + Naturally aged,144.789897,val
+554,252,Solutionised + Naturally aged,145.0,val
+555,254,Solutionised + Naturally aged,186.158439,test
+556,259,Solutionised + Naturally aged,119.0,train
+557,271,Solutionised + Naturally aged,206.84271,train
+558,272,Solutionised + Naturally aged,205.0,train
+559,273,Solutionised + Naturally aged,275.79028,train
+560,275,Solutionised + Naturally aged,275.0,train
+561,277,Solutionised + Naturally aged,232.5,train
+562,279,Solutionised + Naturally aged,290.0,train
+563,281,Solutionised + Naturally aged,289.579794,train
+564,259,Solutionised + Naturally aged,119.0,train
+565,259,Solutionised + Naturally aged,119.0,train
+566,294,Artificial aged,144.789897,val
+567,294,Artificial aged,144.789897,val
+568,294,Artificial aged,145.0,val
+569,294,Artificial aged,145.0,val
+570,295,Artificial aged,119.0,train
+571,296,Artificial aged,260.0,val
+572,297,Artificial aged,216.5,train
+573,298,Artificial aged,185.0,val
+574,299,Artificial aged,315.0,train
+575,300,Artificial aged,125.0,train
+576,301,Artificial aged,153.0,val
+577,302,Artificial aged,229.0,val
+578,303,Artificial aged,139.0,val
+579,304,Artificial aged,160.0,train
+580,305,Artificial aged,236.0,val
+581,306,Solutionised + Artificially peak aged,193.053196,train
+582,307,Solutionised + Artificially peak aged,213.737467,train
+583,307,Solutionised + Artificially peak aged,215.0,train
+584,307,Solutionised + Artificially peak aged,215.0,train
+585,307,Solutionised + Artificially peak aged,234.421738,train
+586,308,Solutionised + Artificially peak aged,195.0,train
+587,309,Solutionised + Artificially peak aged,227.526981,val
+588,310,Solutionised + Artificially peak aged,173.5,train
+589,311,Solutionised + Artificially peak aged,162.5,train
+590,312,Solutionised + Artificially peak aged,269.2,train
+591,312,Solutionised + Artificially peak aged,229.5,train
+592,312,Solutionised + Artificially peak aged,267.5,train
+593,312,Solutionised + Artificially peak aged,271.3,train
+594,312,Solutionised + Artificially peak aged,257.0,train
+595,312,Solutionised + Artificially peak aged,128.5,train
+596,313,Solutionised + Artificially peak aged,184.0,train
+597,314,Solutionised + Artificially peak aged,189.0,train
+598,315,Solutionised + Artificially peak aged,230.0,train
+599,316,Solutionised + Artificially peak aged,296.474551,val
+600,317,Solutionised + Artificially peak aged,280.0,train
+601,318,Solutionised + Artificially peak aged,275.79028,train
+602,319,Solutionised + Artificially peak aged,298.0,train
+603,319,Solutionised + Artificially peak aged,298.0,train
+604,320,Solutionised + Artificially peak aged,275.0,train
+605,321,Solutionised + Artificially peak aged,322.0,val
+606,322,Solutionised + Artificially peak aged,243.5,train
+607,323,Solutionised + Artificially peak aged,296.474551,train
+608,323,Solutionised + Artificially peak aged,285.0,train
+609,324,Solutionised + Artificially peak aged,220.63222400000004,train
+610,325,Solutionised + Artificially peak aged,211.0,train
+611,326,Solutionised + Artificially peak aged,370.0,test
+612,327,Solutionised + Artificially peak aged,235.0,train
+613,327,Solutionised + Artificially peak aged,235.0,train
+614,328,Solutionised + Artificially peak aged,282.0,train
+615,328,Solutionised + Artificially peak aged,309.6,train
+616,328,Solutionised + Artificially peak aged,314.9,train
+617,328,Solutionised + Artificially peak aged,299.9,train
+618,328,Solutionised + Artificially peak aged,276.7,train
+619,328,Solutionised + Artificially peak aged,165.0,train
+620,329,Solutionised + Artificially peak aged,260.0,val
+621,330,Solutionised + Artificially peak aged,231.0,train
+622,331,Solutionised + Artificially peak aged,276.0,train
+623,332,Solutionised + Artificially peak aged,310.5,train
+624,333,Solutionised + Artificially peak aged,85.0,train
+625,334,Solutionised + Artificially peak aged,329.35,train
+626,334,Solutionised + Artificially peak aged,331.26,train
+627,334,Solutionised + Artificially peak aged,326.5,train
+628,334,Solutionised + Artificially peak aged,274.2,train
+629,334,Solutionised + Artificially peak aged,206.7,train
+630,334,Solutionised + Artificially peak aged,163.2,train
+631,335,Solutionised + Artificially peak aged,290.0,test
+632,335,Solutionised + Artificially peak aged,290.0,test
+633,336,Solutionised + Artificially peak aged,366.0,train
+634,336,Solutionised + Artificially peak aged,366.0,train
+635,337,Solutionised + Artificially peak aged,358.5273640000001,test
+636,338,Solutionised + Artificially peak aged,362.0,train
+637,339,Solutionised + Artificially peak aged,322.0,train
+638,339,Solutionised + Artificially peak aged,322.0,train
+639,340,Solutionised + Artificially peak aged,260.0,train
+640,341,Solutionised + Artificially peak aged,350.0,train
+641,342,Solutionised + Artificially peak aged,324.0,train
+642,342,Solutionised + Artificially peak aged,296.0,train
+643,342,Solutionised + Artificially peak aged,296.0,train
+644,343,Solutionised + Artificially peak aged,324.0,train
+645,344,Solutionised + Artificially peak aged,331.0,val
+646,343,Solutionised + Artificially peak aged,324.0,train
+647,345,Solutionised + Artificially peak aged,360.0,train
+648,345,Solutionised + Artificially peak aged,365.0,train
+649,345,Solutionised + Artificially peak aged,375.0,train
+650,345,Solutionised + Artificially peak aged,351.0,train
+651,345,Solutionised + Artificially peak aged,357.0,train
+652,345,Solutionised + Artificially peak aged,362.0,train
+653,346,Solutionised + Artificially peak aged,276.0,test
+654,347,Solutionised + Artificially peak aged,373.0,train
+655,348,Solutionised + Artificially peak aged,373.0,train
+656,348,Solutionised + Artificially peak aged,373.0,train
+657,349,Solutionised + Artificially peak aged,336.0,train
+658,350,Solutionised + Artificially peak aged,372.0,train
+659,350,Solutionised + Artificially peak aged,352.0,train
+660,350,Solutionised + Artificially peak aged,352.0,train
+661,351,Solutionised + Artificially peak aged,351.0,train
+662,352,Solutionised + Artificially peak aged,349.0,train
+663,352,Solutionised + Artificially peak aged,349.0,train
+664,353,Solutionised + Artificially peak aged,260.0,val
+665,354,Solutionised + Artificially peak aged,260.0,train
+666,355,Solutionised + Artificially peak aged,325.0,train
+667,356,Solutionised + Artificially peak aged,359.0,train
+668,356,Solutionised + Artificially peak aged,359.0,train
+669,357,Solutionised + Artificially peak aged,358.5273640000001,train
+670,358,Solutionised + Artificially peak aged,360.0,train
+671,359,Solutionised + Artificially peak aged,425.0,val
+672,359,Solutionised + Artificially peak aged,425.0,val
+673,360,Solutionised + Artificially peak aged,270.0,train
+674,361,Solutionised + Artificially peak aged,317.0,train
+675,362,Solutionised + Artificially peak aged,451.0,train
+676,363,Solutionised + Artificially peak aged,255.0,train
+677,364,Solutionised + Artificially peak aged,420.0,train
+678,365,Solutionised + Artificially peak aged,255.106009,train
+679,366,Solutionised + Artificially peak aged,472.5,train
+680,367,Solutionised + Artificially peak aged,314.0,train
+681,367,Solutionised + Artificially peak aged,219.0,train
+682,367,Solutionised + Artificially peak aged,399.0,train
+683,367,Solutionised + Artificially peak aged,393.0,train
+684,368,Solutionised + Artificially peak aged,350.0,train
+685,369,Solutionised + Artificially peak aged,530.8962889999998,train
+686,370,Solutionised + Artificially peak aged,268.895523,train
+687,371,Solutionised + Artificially peak aged,415.0,train
+688,372,Solutionised + Artificially peak aged,435.0,train
+689,373,Solutionised + Artificially peak aged,440.0,train
+690,373,Solutionised + Artificially peak aged,437.0,train
+691,373,Solutionised + Artificially peak aged,378.0,train
+692,373,Solutionised + Artificially peak aged,425.0,train
+693,374,Solutionised + Artificially peak aged,680.0,val
+694,374,Solutionised + Artificially peak aged,680.0,val
+695,375,Solutionised + Artificially peak aged,393.001149,test
+696,376,Solutionised + Artificially peak aged,413.68542,train
+697,377,Solutionised + Artificially peak aged,508.9,train
+698,377,Solutionised + Artificially peak aged,508.9,train
+699,378,Solutionised + Artificially peak aged,430.63,train
+700,378,Solutionised + Artificially peak aged,430.63,train
+701,379,Solutionised + Artificially peak aged,335.0,train
+702,380,Solutionised + Artificially peak aged,232.5,test
+703,381,Solutionised + Artificially peak aged,378.0,train
+704,381,Solutionised + Artificially peak aged,339.0,train
+705,381,Solutionised + Artificially peak aged,330.0,train
+706,381,Solutionised + Artificially peak aged,339.0,train
+707,382,Solutionised + Artificially peak aged,363.0,train
+708,383,Solutionised + Artificially peak aged,382.0,train
+709,384,Solutionised + Artificially peak aged,489.19,train
+710,384,Solutionised + Artificially peak aged,489.19,train
+711,385,Solutionised + Artificially peak aged,180.2,train
+712,385,Solutionised + Artificially peak aged,169.0,train
+713,386,Solutionised + Artificially peak aged,415.0,train
+714,386,Solutionised + Artificially peak aged,414.0,train
+715,386,Solutionised + Artificially peak aged,415.0,train
+716,387,Solutionised + Artificially peak aged,200.6,test
+717,387,Solutionised + Artificially peak aged,193.9,test
+718,388,Solutionised + Artificially peak aged,221.1,train
+719,388,Solutionised + Artificially peak aged,214.8,train
+720,389,Solutionised + Artificially peak aged,468.843476,train
+721,390,Solutionised + Artificially peak aged,165.0,train
+722,390,Solutionised + Artificially peak aged,185.0,train
+723,391,Solutionised + Artificially peak aged,410.0,train
+724,391,Solutionised + Artificially peak aged,410.0,train
+725,392,Solutionised + Artificially peak aged,482.0,train
+726,393,Solutionised + Artificially peak aged,496.0,train
+727,393,Solutionised + Artificially peak aged,496.0,train
+728,394,Solutionised + Artificially peak aged,397.0,train
+729,394,Solutionised + Artificially peak aged,420.0,train
+730,395,Solutionised + Artificially peak aged,505.0,train
+731,396,Solutionised + Artificially peak aged,505.0,train
+732,397,Solutionised + Artificially peak aged,515.1,train
+733,398,Solutionised + Artificially peak aged,503.317261,train
+734,399,Solutionised + Artificially peak aged,472.0,val
+735,399,Solutionised + Artificially peak aged,472.0,val
+736,400,Solutionised + Artificially peak aged,475.0,val
+737,401,Solutionised + Artificially peak aged,444.5,test
+738,402,Solutionised + Artificially peak aged,485.0,train
+739,403,Solutionised + Artificially peak aged,535.0,train
+740,403,Solutionised + Artificially peak aged,535.0,train
+741,403,Solutionised + Artificially peak aged,535.0,train
+742,404,Solutionised + Artificially peak aged,500.0,train
+743,405,Solutionised + Artificially peak aged,583.0,train
+744,405,Solutionised + Artificially peak aged,583.0,train
+745,406,Solutionised + Artificially peak aged,505.0,train
+746,406,Solutionised + Artificially peak aged,505.0,train
+747,407,Solutionised + Artificially peak aged,537.791046,train
+748,408,Solutionised + Artificially peak aged,540.0,test
+749,0,Solutionised + Artificially peak aged,583.3,train
+750,409,Solutionised + Artificially peak aged,532.0,train
+751,409,Solutionised + Artificially peak aged,532.0,train
+752,410,Solutionised + Artificially peak aged,614.0,train
+753,410,Solutionised + Artificially peak aged,614.0,train
+754,411,Solutionised + Artificially peak aged,602.0,train
+755,411,Solutionised + Artificially peak aged,602.0,train
+756,412,Solutionised + Artificially peak aged,499.0,train
+757,412,Solutionised + Artificially peak aged,441.0,train
+758,413,Solutionised + Artificially peak aged,627.4228870000002,train
+759,414,Solutionised + Artificially peak aged,521.0,val
+760,414,Solutionised + Artificially peak aged,521.0,val
+761,415,Solutionised + Artificially peak aged,727.0,train
+762,416,Solutionised + Artificially peak aged,634.0,train
+763,416,Solutionised + Artificially peak aged,634.0,train
+764,417,Solutionised + Artificially peak aged,728.0,train
+765,418,Solutionised + Artificially peak aged,729.0,train
+766,419,Solutionised + Artificially peak aged,696.0,train
+767,420,Solutionised + Artificially peak aged,738.0,train
+768,421,Solutionised + Artificially peak aged,721.0,train
+769,422,Solutionised + Artificially peak aged,315.0,train
+770,423,Solutionised + Artificially peak aged,742.0,train
+771,424,Solutionised + Artificially peak aged,317.1588220000001,test
+772,425,Solutionised + Artificially peak aged,748.0,train
+773,426,Solutionised + Artificially peak aged,790.0,train
+774,427,Solutionised + Artificially peak aged,195.0,train
+775,428,Solutionised + Artificially peak aged,257.0,test
+776,429,Solutionised + Artificially peak aged,229.0,train
+777,430,Solutionised + Artificially peak aged,257.0,train
+778,336,Solutionised + Artificially peak aged,438.0,train
+779,336,Solutionised + Artificially peak aged,438.0,train
+780,431,Solutionised + Artificially peak aged,180.2,train
+781,432,Solutionised + Artificially peak aged,200.6,train
+782,433,Solutionised + Artificially peak aged,221.1,train
+783,431,Solutionised + Artificially peak aged,169.0,train
+784,432,Solutionised + Artificially peak aged,193.9,train
+785,433,Solutionised + Artificially peak aged,214.8,train
+786,434,Solutionised + Artificially peak aged,213.2,train
+787,435,Solutionised + Artificially peak aged,218.6,val
+788,436,Solutionised + Artificially peak aged,255.5,train
+789,437,Solutionised + Artificially peak aged,370.0,train
+790,438,Solutionised + Artificially peak aged,372.316878,train
+791,368,Solutionised + Artificially peak aged,350.0,train
+792,439,Solutionised + Artificially peak aged,315.0,train
+793,440,Solutionised + Artificially peak aged,344.73785,val
+794,441,Solutionised + Artificially peak aged,490.0,train
+795,441,Solutionised + Artificially peak aged,450.0,train
+796,442,Solutionised + Artificially peak aged,434.5,train
+797,443,Solutionised + Artificially peak aged,468.843476,train
+798,440,Solutionised + Artificially peak aged,344.73785,val
+799,444,Solutionised + Artificially peak aged,551.5,train
+800,444,Solutionised + Artificially peak aged,538.0,train
+801,445,Solutionised + Artificially peak aged,290.5,train
+802,446,Solutionised + Artificially peak aged,240.0,train
+803,447,Solutionised + Artificially peak aged,200.0,train
+804,329,Solutionised + Artificially peak aged,253.5,val
+805,332,Solutionised + Artificially peak aged,260.0,train
+806,448,Solutionised + Artificially peak aged,320.0,train
+807,449,Solutionised + Artificially peak aged,366.0,train
+808,450,Solutionised + Artificially peak aged,290.0,val
+809,451,Solutionised + Artificially peak aged,289.579794,train
+810,382,Solutionised + Artificially peak aged,333.5,train
+811,383,Solutionised + Artificially peak aged,390.0,train
+812,452,Solutionised + Artificially peak aged,261.0,train
+813,401,Solutionised + Artificially peak aged,424.0,test
+814,453,Solutionised + Artificially peak aged,395.0,train
+815,453,Solutionised + Artificially peak aged,395.0,train
+816,318,Solutionised + Artificially peak aged,275.79028,train
+817,320,Solutionised + Artificially peak aged,275.0,train
+818,323,Solutionised + Artificially peak aged,296.474551,train
+819,329,Solutionised + Artificially peak aged,261.0,val
+820,357,Solutionised + Artificially peak aged,358.5273640000001,train
+821,358,Solutionised + Artificially peak aged,360.0,train
+822,371,Solutionised + Artificially peak aged,415.0,train
+823,454,Solutionised + Artificially peak aged,517.0,train
+824,454,Solutionised + Artificially peak aged,517.0,train
+825,376,Solutionised + Artificially peak aged,413.68542,train
+826,383,Solutionised + Artificially peak aged,379.0,train
+827,389,Solutionised + Artificially peak aged,468.843476,train
+828,455,Solutionised + Artificially peak aged,470.0,train
+829,455,Solutionised + Artificially peak aged,470.0,train
+830,441,Solutionised + Artificially peak aged,460.0,train
+831,441,Solutionised + Artificially peak aged,510.0,train
+832,442,Solutionised + Artificially peak aged,486.5,train
+833,396,Solutionised + Artificially peak aged,505.0,train
+834,398,Solutionised + Artificially peak aged,503.317261,train
+835,401,Solutionised + Artificially peak aged,420.5,test
+836,404,Solutionised + Artificially peak aged,503.0,train
+837,404,Solutionised + Artificially peak aged,510.0,train
+838,404,Solutionised + Artificially peak aged,503.0,train
+839,407,Solutionised + Artificially peak aged,537.791046,train
+840,408,Solutionised + Artificially peak aged,540.0,test
+841,413,Solutionised + Artificially peak aged,627.4228870000002,train
+842,329,Solutionised + Artificially peak aged,261.0,val
+843,401,Solutionised + Artificially peak aged,445.0,test
+844,329,Solutionised + Artificially peak aged,261.0,val
+845,383,Solutionised + Artificially peak aged,379.0,train
+846,401,Solutionised + Artificially peak aged,445.0,test
+847,329,Solutionised + Artificially peak aged,261.0,val
+848,383,Solutionised + Artificially peak aged,369.0,train
+849,401,Solutionised + Artificially peak aged,417.0,test
+850,456,Solutionised + Artificially peak aged,489.5,train
+851,457,Solutionised + Artificially over aged,180.0,test
+852,457,Solutionised + Artificially over aged,180.0,test
+853,458,Solutionised + Artificially over aged,189.0,train
+854,458,Solutionised + Artificially over aged,189.0,train
+855,459,Solutionised + Artificially over aged,205.0,test
+856,459,Solutionised + Artificially over aged,205.0,test
+857,460,Solutionised + Artificially over aged,280.0,train
+858,460,Solutionised + Artificially over aged,280.0,train
+859,461,Solutionised + Artificially over aged,474.21,train
+860,461,Solutionised + Artificially over aged,474.21,train
+861,462,Solutionised + Artificially over aged,420.29,train
+862,462,Solutionised + Artificially over aged,420.29,train
+863,463,Solutionised + Artificially over aged,482.3,train
+864,463,Solutionised + Artificially over aged,482.3,train
+865,464,Solutionised + Artificially over aged,610.0,test
+866,464,Solutionised + Artificially over aged,610.0,test
+867,465,Solutionised + Artificially over aged,195.0,train
+868,466,Solutionised + Artificially over aged,222.0,train
+869,467,Solutionised + Artificially over aged,181.0,train
+870,468,Solutionised + Artificially over aged,222.0,train
+871,469,Solutionised + Artificially over aged,324.0,train
+872,470,Solutionised + Artificially over aged,255.106009,train
+873,470,Solutionised + Artificially over aged,255.0,train
+874,471,Solutionised + Artificially over aged,448.0,train
+875,472,Solutionised + Artificially over aged,450.2,train
+876,473,Solutionised + Artificially over aged,434.369691,val
+877,474,Solutionised + Artificially over aged,375.5,train
+878,475,Solutionised + Artificially over aged,505.0,val
+879,475,Solutionised + Artificially over aged,505.0,val
+880,475,Solutionised + Artificially over aged,505.0,val
+881,476,Solutionised + Artificially over aged,450.0,train
+882,1,Solutionised + Artificially over aged,513.0,train
+883,477,Solutionised + Artificially over aged,410.0,train
+884,478,Solutionised + Artificially over aged,410.0,train
+885,479,Solutionised + Artificially over aged,448.0,train
+886,479,Solutionised + Artificially over aged,448.0,train
+887,480,Solutionised + Artificially over aged,420.0,train
+888,481,Solutionised + Artificially over aged,386.0,val
+889,482,Solutionised + Artificially over aged,476.0,val
+890,482,Solutionised + Artificially over aged,490.0,val
+891,482,Solutionised + Artificially over aged,476.0,val
+892,474,Solutionised + Artificially over aged,362.0,train
+893,483,Solutionised + Artificially over aged,490.0,test
+894,483,Solutionised + Artificially over aged,490.0,test
+895,478,Solutionised + Artificially over aged,410.0,train
+896,474,Solutionised + Artificially over aged,375.5,train
+897,484,Solutionised + Artificially over aged,435.0,train
+898,485,Solutionised + Artificially over aged,383.0,test
+899,474,Solutionised + Artificially over aged,375.5,train
+900,484,Solutionised + Artificially over aged,435.0,train
+901,486,Solutionised + Artificially over aged,386.5,train
+902,477,Solutionised + Artificially over aged,421.0,train
+903,478,Solutionised + Artificially over aged,421.0,train
+904,474,Solutionised + Artificially over aged,355.0,train
+905,476,Solutionised + Artificially over aged,435.0,train
+906,487,Solutionised + Artificially over aged,455.0,train
+907,487,Solutionised + Artificially over aged,455.0,train
+908,483,Solutionised + Artificially over aged,440.0,test
+909,485,Solutionised + Artificially over aged,410.5,test
+910,486,Solutionised + Artificially over aged,399.5,train
+911,488,Solutionised + Artificially over aged,455.0,train
+912,489,Solutionised + Artificially over aged,402.5,train
+913,484,Solutionised + Artificially over aged,470.0,train
+914,490,Solutionised + Artificially over aged,393.0,train
+915,486,Solutionised + Artificially over aged,427.5,train
+916,486,Solutionised + Artificially over aged,403.0,train
+917,485,Solutionised + Artificially over aged,369.0,test
+918,486,Solutionised + Artificially over aged,389.5,train
+919,491,Solutionised + Artificially over aged,417.0,train
+920,492,Solutionised + Artificially over aged,496.422504,train
+921,474,Solutionised + Artificially over aged,424.0,train
+922,493,Solutionised + Artificially over aged,505.0,train
+923,481,Solutionised + Artificially over aged,406.5,val
+924,481,Solutionised + Artificially over aged,428.5,val
+925,474,Solutionised + Artificially over aged,406.5,train
+926,484,Solutionised + Artificially over aged,490.0,train
+927,490,Solutionised + Artificially over aged,410.0,train
+928,494,Solutionised + Artificially over aged,468.0,test
+929,494,Solutionised + Artificially over aged,468.0,test
+930,486,Solutionised + Artificially over aged,448.5,train
+931,493,Solutionised + Artificially over aged,505.0,train
+932,495,Solutionised + Artificially over aged,541.5,train
+933,474,Solutionised + Artificially over aged,427.5,train
+934,474,Solutionised + Artificially over aged,427.5,train
+935,486,Solutionised + Artificially over aged,448.5,train
+936,491,Solutionised + Artificially over aged,529.5,train
+937,460,Solutionised + Artificially over aged,440.0,train
+938,460,Solutionised + Artificially over aged,440.0,train
+939,496,Solutionised + Artificially over aged,500.0,train
+940,497,Solutionised + Artificially over aged,538.0,test
+941,497,Solutionised + Artificially over aged,538.0,test
+942,498,Solutionised + Artificially over aged,583.5,train
+943,499,Solutionised + Artificially over aged,593.0,train
+944,499,Solutionised + Artificially over aged,593.0,train
+945,499,Solutionised + Artificially over aged,620.0,train
+946,496,Solutionised + Artificially over aged,551.5,train
+947,498,Solutionised + Artificially over aged,584.5,train
+948,500,Solutionised + Artificially over aged,240.5,train
+949,501,Solutionised + Artificially over aged,152.0,train
+950,502,Solutionised + Artificially over aged,168.0,train
+951,503,Solutionised + Artificially over aged,205.0,train
+952,504,Solutionised + Artificially over aged,301.0,val
+953,504,Solutionised + Artificially over aged,301.0,val
+954,505,Solutionised + Artificially over aged,482.0,train
+955,505,Solutionised + Artificially over aged,517.0,train
+956,506,Solutionised + Artificially over aged,490.0,train
+957,506,Solutionised + Artificially over aged,490.0,train
+958,507,Solutionised + Artificially over aged,345.0,train
+959,507,Solutionised + Artificially over aged,345.0,train
+960,508,Solutionised + Artificially over aged,310.0,train
+961,509,Solutionised + Artificially over aged,386.0,train
+962,510,Solutionised + Artificially over aged,345.0,train
+963,511,Solutionised + Artificially over aged,637.0,train
+964,511,Solutionised + Artificially over aged,574.0,train
+965,512,Solutionised + Artificially over aged,310.264065,test
+966,513,Solutionised + Artificially over aged,448.159205,train
+967,514,Solutionised + Artificially over aged,425.0,train
+968,514,Solutionised + Artificially over aged,483.0,train
+969,462,Solutionised + Artificially over aged,413.4,train
+970,462,Solutionised + Artificially over aged,413.4,train
+971,463,Solutionised + Artificially over aged,475.41,train
+972,463,Solutionised + Artificially over aged,475.41,train
+973,515,Solutionised + Artificially over aged,630.0,test
+974,515,Solutionised + Artificially over aged,630.0,test
+975,464,Solutionised + Artificially over aged,441.0,test
+976,464,Solutionised + Artificially over aged,441.0,test
+977,516,Solutionised + Artificially over aged,358.5273640000001,train
+978,517,Solutionised + Artificially over aged,552.0,train
+979,517,Solutionised + Artificially over aged,587.0,train
+980,513,Solutionised + Artificially over aged,413.68542,train
+981,518,Solutionised + Artificially over aged,350.0,val
+982,519,Solutionised + Artificially over aged,351.632607,train
+983,469,Solutionised + Artificially over aged,396.5,train
+984,520,Solutionised + Artificially over aged,333.5,train
+985,521,Solutionised + Artificially over aged,476.0,train
+986,521,Solutionised + Artificially over aged,476.0,train
+987,521,Solutionised + Artificially over aged,476.0,train
+988,522,Solutionised + Artificially over aged,240.0,train
+989,522,Solutionised + Artificially over aged,241.31649500000003,train
+990,500,Solutionised + Artificially over aged,241.0,train
+991,517,Solutionised + Artificially over aged,505.0,train
+992,517,Solutionised + Artificially over aged,568.0,train
+993,523,Solutionised + Artificially over aged,434.5,train
+994,524,Solutionised + Artificially over aged,483.0,train
+995,524,Solutionised + Artificially over aged,483.0,train
+996,524,Solutionised + Artificially over aged,483.0,train
+997,525,Solutionised + Artificially over aged,520.0,train
+998,525,Solutionised + Artificially over aged,520.0,train
+999,526,Solutionised + Artificially over aged,520.0,train
+1000,522,Solutionised + Artificially over aged,185.0,train
+1001,522,Solutionised + Artificially over aged,186.158439,train
+1002,500,Solutionised + Artificially over aged,186.0,train
+1003,522,Solutionised + Artificially over aged,268.895523,train
+1004,522,Solutionised + Artificially over aged,270.0,train
+1005,500,Solutionised + Artificially over aged,269.0,train
+1006,522,Solutionised + Artificially over aged,296.474551,train
+1007,527,Solutionised + Artificially over aged,500.0,train
+1008,527,Solutionised + Artificially over aged,500.0,train
+1009,527,Solutionised + Artificially over aged,500.0,train
+1010,528,Solutionised + Artificially over aged,442.5,train
+1011,529,Solutionised + Artificially over aged,455.0,train
+1012,529,Solutionised + Artificially over aged,455.0,train
+1013,529,Solutionised + Artificially over aged,455.0,train
+1014,530,Solutionised + Artificially over aged,440.0,train
+1015,513,Solutionised + Artificially over aged,448.159205,train
+1016,518,Solutionised + Artificially over aged,350.0,val
+1017,519,Solutionised + Artificially over aged,351.632607,train
+1018,531,Solutionised + Artificially over aged,386.5,train
+1019,469,Solutionised + Artificially over aged,406.5,train
+1020,520,Solutionised + Artificially over aged,310.5,train
+1021,469,Solutionised + Artificially over aged,399.0,train
+1022,469,Solutionised + Artificially over aged,399.0,train
+1023,520,Solutionised + Artificially over aged,283.0,train
+1024,520,Solutionised + Artificially over aged,300.0,train
+1025,513,Solutionised + Artificially over aged,489.527747,train
+1026,469,Solutionised + Artificially over aged,431.0,train
+1027,532,Solutionised + Artificially over aged,389.0,val
+1028,518,Solutionised + Artificially over aged,395.0,val
+1029,519,Solutionised + Artificially over aged,393.001149,train
+1030,533,Solutionised + Artificially over aged,400.0,test
+1031,534,Solutionised + Artificially over aged,390.0,train
+1032,534,Solutionised + Artificially over aged,390.0,train
+1033,520,Solutionised + Artificially over aged,348.5,train
+1034,535,Solutionised + Artificially over aged,380.0,train
+1035,536,Solutionised + Artificially over aged,379.211635,train
+1036,537,Solutionised + Artificially over aged,336.0,train
+1037,516,Solutionised + Artificially over aged,393.001149,train
+1038,516,Solutionised + Artificially over aged,455.053962,train
+1039,2,Solutionised + Artificially peak aged,300.0,train
+1040,538,No Processing,105.0,train
+1041,539,No Processing,58.0,train
+1042,540,No Processing,110.0,train
+1043,541,Strain hardened,414.0,val
+1044,542,Strain hardened,433.0,train

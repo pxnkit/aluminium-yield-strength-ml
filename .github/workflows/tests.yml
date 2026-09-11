@@ -1,0 +1,27 @@
+name: Reproducibility checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install numerical environment
+        run: python -m pip install -r requirements.txt
+      - name: Unit and input-contract tests
+        run: python -m unittest discover -s tests -v
+      - name: Verify published numerical evidence
+        run: python scripts/verify_results.py results/release
+      - name: Two-resample fitting smoke test
+        run: python scripts/run_experiments.py --experiment ablation --repeats 2 --output outputs/ci-smoke
+      - name: Verify smoke-test predictions and splits
+        run: python scripts/verify_results.py outputs/ci-smoke
