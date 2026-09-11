@@ -1,0 +1,11 @@
+# Changelog
+
+## 0.1.0 — 2026-09-11
+
+- Curated the 1,154-row local source table, 1,045-row modeling tables and historical group-aware split manifest with explicit attribution and data-contract documentation.
+- Added matched comparisons of eight regression algorithms, two-algorithm input ablations and three CatBoost input-representation arms over 25 group-disjoint development resamples.
+- Added a transparent historical compact-model reproduction and corrected net aggregation of one-hot processing SHAP contributions.
+- Exported every development prediction, resample assignment, metric summary, protocol, package version and verification result.
+- Added processing, composition, proxy-group, correlation, PCA, missing-variable and outlier audit tables.
+- Added publication-style data-generated figures, a Colab entry notebook, automated tests and GitHub Actions verification.
+- Documented that proxy groups are not independent alloy identities, the historical holdout is not external validation, and no calibrated uncertainty or descriptor accuracy advantage is established.
