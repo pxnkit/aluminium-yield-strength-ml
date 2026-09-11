@@ -98,6 +98,6 @@ The newly packaged software is MIT-licensed. **Data and co-developed descriptors
 
 The supplied descriptor table makes the regression experiments runnable. It does not make the upstream first-principles/CALPHAD descriptor-generation pipeline independently reproducible. This release makes no claim of a new regression algorithm, validated extrapolation, or a universal materials law.
 
-Maintainer: **Pankit Brahmkhatri**. Use [CITATION.cff](CITATION.cff) for this software and cite the experimental dataset separately. Scientific questions and reproducible issues can be raised through the repository's Issues tab.
+Maintainer: **Pankit Brahmkhatri**. Project collaborator and repository administrator: **[Lukas Volkmer](https://github.com/lvolkmer)**. See [CONTRIBUTORS.md](CONTRIBUTORS.md) for the contribution record. Use [CITATION.cff](CITATION.cff) for this software and cite the experimental dataset separately. Scientific questions and reproducible issues can be raised through the repository's Issues tab.
 
 Release history is recorded in [CHANGELOG.md](CHANGELOG.md).
