@@ -1,10 +1,11 @@
 # Changelog
 
-## Paper revision reproduction
+## Benchmark results and reproducibility
 
-- Added the frozen revision split manifest, per-row predictions and scores for 589 evaluations across three model families.
+- Published the fixed splits, per-row predictions and scores for 589 evaluations across three model families.
 - Added independent replay, CPU refits, supplementary PCA and learning-curve scripts, compact-model diagnostics and a paper-to-output guide.
 - Kept the original benchmark and public input hashes unchanged. Documented analyses that cannot be rerun from this deposit alone.
+- Verified that all 118,926 saved prediction rows matched the fresh refit on the pinned setup.
 
 ## 0.1.0 — 2026-09-11
 

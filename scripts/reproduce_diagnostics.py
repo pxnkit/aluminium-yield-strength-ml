@@ -2,7 +2,7 @@
 import argparse
 from pathlib import Path
 
-from reproduce_revision import ROOT, inventory
+from benchmark import ROOT, inventory
 from run_experiments import COMPACT
 
 import numpy as np

@@ -10,7 +10,7 @@ import pandas as pd
 from sklearn.decomposition import PCA
 from sklearn.preprocessing import StandardScaler
 
-from reproduce_revision import ROOT, inventory
+from benchmark import ROOT, inventory
 
 
 def main():

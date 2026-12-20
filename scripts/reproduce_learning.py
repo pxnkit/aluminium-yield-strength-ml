@@ -2,7 +2,7 @@
 import argparse
 from pathlib import Path
 
-from reproduce_revision import REFERENCE, ROOT, inventory
+from benchmark import ROOT, inventory
 from run_experiments import make_pipeline, metrics
 
 import matplotlib
@@ -59,7 +59,7 @@ def main():
                          train_rows_mean=fits.n_train.mean(), n_subset_orders=len(seeds)))
     keys = ["model", "arm", "fraction"]
     table = pd.DataFrame(rows).set_index(keys)
-    baseline = pd.read_csv(REFERENCE / "learning_curve_summary.csv").set_index(keys).loc[table.index]
+    baseline = pd.read_csv(ROOT / "results" / "analysis" / "learning_curve_summary.csv").set_index(keys).loc[table.index]
     args.output.mkdir(parents=True, exist_ok=True)
     table.to_csv(args.output / "learning_curve_summary.csv")
     (table - baseline).to_csv(args.output / "delta_from_reference.csv")

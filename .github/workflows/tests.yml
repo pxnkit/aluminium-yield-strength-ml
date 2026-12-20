@@ -21,13 +21,13 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Verify published numerical evidence
         run: python scripts/verify_results.py results/release
-      - name: Replay revised-paper predictions and recreate PCA
+      - name: Verify benchmark predictions and diagnostics
         run: |
-          python scripts/reproduce_revision.py verify
+          python scripts/benchmark.py verify
           python scripts/reproduce_pca.py
           python scripts/reproduce_diagnostics.py
-      - name: Refit representative revised-paper models
-        run: python scripts/reproduce_revision.py refit --scope smoke --output outputs/revision-smoke
+      - name: Refit five benchmark models
+        run: python scripts/benchmark.py refit --scope smoke --output outputs/benchmark-smoke
       - name: Two-resample fitting smoke test
         run: python scripts/run_experiments.py --experiment ablation --repeats 2 --output outputs/ci-smoke
       - name: Verify smoke-test predictions and splits
