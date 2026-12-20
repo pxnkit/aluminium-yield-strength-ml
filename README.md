@@ -1,4 +1,4 @@
-# Aluminium yield-strength prediction
+# Interpretable yield-strength prediction in lean aluminium alloys
 
 **Group-aware machine learning, processing ablations and descriptor comparisons for experimental aluminium-alloy data.**
 
@@ -6,9 +6,42 @@
 
 Yield strength depends on both alloy chemistry and processing history. This research repository examines how much predictive information these inputs provide, compares linear and tree-based regressors under matched data partitions, and makes the underlying predictions available for inspection.
 
-The analysis uses **1,045 reported measurements, 51 supplied descriptors and nine processing classes**. Repeated input representations are kept together using 543 descriptor–processing proxy groups. These groups reduce a specific route of data overlap; they are not confirmed independent alloy identities.
+The analysis uses **1,045 reported measurements from 341 compositions**, 51 supplied descriptors and nine processing classes. Repeated input representations are kept together using 543 descriptor–processing proxy groups. These groups reduce a specific route of data overlap; they are not confirmed independent alloy identities.
 
-## Main findings
+## Reproduce the revised paper
+
+**Main result:** descriptors and elemental concentrations gave comparable accuracy in the represented alloy space. With processing included in both models, the 51 descriptors reduced error on Cu, Zn and Li in the strict element-out tests across all three ensembles, and increased error for Mn. The absolute errors for Li remained large. These tests show where the representation helped, not which strengthening mechanism caused the changes.
+
+| Evaluation | Paper result |
+|---|---|
+| 25 matched group-aware resamples, CatBoost | Mean row R²: 0.862 concentrations, 0.864 descriptors, 0.862 combined |
+| 5 composition-disjoint folds, CatBoost | Mean row R²: 0.868 concentrations, 0.876 descriptors, 0.881 combined |
+| Strict element-out, CatBoost | Row MAE, concentrations → descriptors (MPa): Cu 109.1 → 88.9; Zn 88.5 → 85.5; Li 154.7 → 121.4; Mn 55.1 → 72.4 |
+| Fixed compact model, internal holdout | 55 groups: R² 0.812, RMSE 65.2 MPa, MAE 43.9 MPa |
+| Supplementary PCA | PC1 + PC2 explain 19.40% of solute concentration variance and 48.03% of descriptor variance |
+
+Use Python 3.12. After installing [requirements.txt](requirements.txt), run these from the repository root:
+
+```bash
+# Check all 589 saved runs without retraining.
+python scripts/reproduce_revision.py verify
+
+# Refit five representative runs, then compare against the archive.
+python scripts/reproduce_revision.py refit --scope smoke --output outputs/paper_smoke
+
+# Refit the entire revision benchmark on the saved splits.
+python scripts/reproduce_revision.py refit --workers 4 --output outputs/paper_refit
+
+# Rebuild the supplementary PCA and learning curves.
+python scripts/reproduce_pca.py
+python scripts/reproduce_learning.py --workers 4
+```
+
+See the [paper reproduction guide](docs/paper_reproduction.md) for a result-to-file map, expected outputs, weighting definitions, and what cannot be reproduced from the public deposit alone. The older benchmark and release files below remain available for comparison.
+
+![Supplementary PCA comparison: descriptors on the left, concentrations on the right, with a shared measured yield-strength colour scale](figures/paper_pca_comparison.png)
+
+## Original benchmark and ablation results
 
 | Matched input ablation | CatBoost R² | Ridge R² |
 |---|---:|---:|
@@ -24,7 +57,7 @@ The historical compact CatBoost model gives **group-mean R² = 0.812, RMSE = 65.
 
 ![Measured versus predicted group-mean yield strength](figures/internal_holdout.png)
 
-The controlled representation comparison finds similar development performance for elemental concentrations, supplied physical descriptors, and their combination. It does **not** demonstrate an accuracy advantage from adding the physical descriptors. The net processing-block SHAP magnitude is about 47.1 MPa, followed by valence-electron-concentration variance at 38.3 MPa; these explain the fitted model, not causal strengthening contributions.
+The original release reports a net processing-block SHAP magnitude of 47.1 MPa. The paper reports 74.2 MPa when the mean absolute magnitudes of the nine processing indicators are summed instead. Both are computed from the same validation predictions. Neither measures a physical strengthening contribution.
 
 Read the [complete release results](docs/results.md), [methods](docs/methods.md) and [limitations](docs/limitations.md) together. The current model-ranking table is generated from this release's matched resamples rather than copied from an earlier manuscript benchmark.
 

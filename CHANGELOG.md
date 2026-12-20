@@ -1,5 +1,11 @@
 # Changelog
 
+## Paper revision reproduction
+
+- Added the frozen revision split manifest, per-row predictions and scores for 589 evaluations across three model families.
+- Added independent replay, CPU refits, supplementary PCA and learning-curve scripts, compact-model diagnostics and a paper-to-output guide.
+- Kept the original benchmark and public input hashes unchanged. Documented analyses that cannot be rerun from this deposit alone.
+
 ## 0.1.0 — 2026-09-11
 
 - Curated the 1,154-row local source table, 1,045-row modeling tables and historical group-aware split manifest with explicit attribution and data-contract documentation.
